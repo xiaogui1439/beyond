@@ -1,0 +1,89 @@
+			.carousel-inner img {
+				-webkit-filter: grayscale(90%);
+				filter: grayscale(90%);
+
+			}
+
+			.container {
+				padding: 80px 120px;
+			}
+
+			.person {
+				border: 5px solid transparent;
+			}
+
+			.person:hover {
+				border-color: #e1e1e1;
+			}
+
+			.menuitem-hover {
+				--bs-dropdown-link-active-color: #fff;
+				--bs-dropdown-link-hover-color: #fff;
+				--bs-dropdown-link-hover-bg: #dc3545;
+				--bs-dropdown-link-active-color: #fff;
+				--bs-dropdown-link-active-bg: #831f29;
+			}
+
+			.card h5 {
+				font-style: italic;
+				color: #963526;
+			}
+			.card p {
+				margin-top: 10px;
+				color: #555;
+			}
+			.list-group-item:first-child {
+				border-top-left-radius: 0;
+				border-top-right-radius: 0;
+			}
+			.list-group-item:last-child {
+				border-bottom-left-radius: 0;
+				border-bottom-right-radius: 0;
+			}
+
+			.btn-dark {
+				--bs-btn-hover-color: #212529;
+				--bs-btn-hover-bg: #fff;
+				--bs-btn-hover-border-color: #373b3e;
+				--bs-btn-active-color: #fff;
+				--bs-btn-active-bg: #dc3545;
+				--bs-btn-active-border-color: #373b3e;
+			}
+
+			.navbar {
+				margin-bottom: 0;			
+				border: 0;
+				font-size: 18px;
+				letter-spacing: 0.5rem !important;
+				opacity: 0.85;
+			}
+
+			/* 添加文字字母间距后，文字离右边边距多了0.5rem*/
+			.navbar .navbar-nav .nav-item .nav-link,
+			.navbar .navbar-brand {
+				color: #d5d5d5 !important;
+			}
+
+			.navbar .navbar-nav .nav-item .nav-link {
+				padding-right: 0px;
+			}
+
+			/* 鼠标经过时白底黑字*/
+			.navbar .navbar-nav .nav-item .nav-link:hover,
+			.navbar .navbar-nav .nav-item .nav-link.active {
+				color: #000 !important;
+				background-color: #fff !important;
+			}
+
+			.form-control:focus {
+				border-color: #f1aeb5;
+				
+				box-shadow: 0 0 0 0.25rem rgba(241, 17, 18, 0.25);
+			}
+
+			#baiduMap {
+				width: 100%;
+				height: 400px;
+				filter: grayscale(100%);
+				background-color: aquamarine;
+			}
